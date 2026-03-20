@@ -1,15 +1,17 @@
 # Project Name
-QA Playground Bank: Login Functionality
+QA Playground Bank
 
 # Description
-Automated Test Case for QA Playground Bank Login Page helps QAs in easier Regression testing. Integration with CI/CD can help in running existing TCs to validate if update in automation doesn't affect existing ones. 
+Automated Test Case for QA Playground Bank Page helps QAs in easier Regression testing. Integration with CI/CD can help in running existing TCs to validate if update in automation doesn't affect existing ones. 
 
 # Scope
-* Automation of Login page
+* Automation of different pages of QA Playground Bank
 * Integation with CI/CD
+* Run selected test cases in CI/CD
+* Use POM for better readability of the framework
 
 # Objective
-* Automating TCs of Login page
+* Automating TCs of QA Playground Bank
 * Integrating to CI/CD
 
 # Test Environment
@@ -24,6 +26,7 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 ***
 
 # Test Case:
+## Login Functionality
 * Should be able to login using valid credential
 * Should not be able to login using invalid credential
 * Error Message should display if Username field is blank
