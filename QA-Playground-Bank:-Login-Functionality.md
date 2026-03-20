@@ -1,4 +1,23 @@
+# Project Name
+QA Playground Bank: Login Functionality
+
+# Description
+Automated Test Case for QA Playground Bank Login Page helps QAs in easier Regression testing. Integration with CI/CD can help in running existing TCs to validate if update in automation doesn't affect existing ones. 
+
+# Scope
+* Automation of Login page
+* Integation with CI/CD
+
+# Objective
+* Automating TCs of Login page
+* Integrating to CI/CD
+
+# Test Environment
 Link: https://www.qaplayground.com/bank 
+Test Framework: Robot Framework
+Version Control: GIT
+IDE: Visual Studio Code
+CI/CD: Github Action
 
 ***
 
