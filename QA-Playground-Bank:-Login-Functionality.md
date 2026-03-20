@@ -20,6 +20,8 @@ IDE: Visual Studio Code
 CI/CD: Github Action
 
 ***
+Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com/Bug_Bug_TEST_PLAN_example_20b66d9113.pdf)
+***
 
 # Test Case:
 * Should be able to login using valid credential
