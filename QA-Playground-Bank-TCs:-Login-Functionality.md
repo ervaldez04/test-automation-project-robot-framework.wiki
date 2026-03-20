@@ -1,4 +1,4 @@
-Link: https://www.qaplayground.com/bank
+Link: https://www.qaplayground.com/bank 
 username/password: admin/admin123
 
 # Test Case:
