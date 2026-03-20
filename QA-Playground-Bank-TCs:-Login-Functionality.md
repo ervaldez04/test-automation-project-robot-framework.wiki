@@ -1,5 +1,7 @@
 Link: https://www.qaplayground.com/bank 
 
+***
+
 # Test Case:
 * Should be able to login using valid credential
 * Should not be able to login using invalid credential
