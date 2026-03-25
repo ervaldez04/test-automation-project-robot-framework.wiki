@@ -32,8 +32,8 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 * Error Message should display if Username field is blank
 * Error Message should display if Password field is blank
 * Error Message should display if both username and password are blank
-* Entered password should not be visible by default
+* Entered password should be hidden by default
 * Entered username should be removed if Clear button is clicked
 * Entered password should be removed if Clear button is clicked
 * Entered username and password should be removed if Clear button is clicked
-* Entered password should be displayed if Toggle Password button is clicked
+* Entered password should be revealed if Toggle Password button is clicked
