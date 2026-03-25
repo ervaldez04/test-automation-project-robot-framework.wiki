@@ -36,4 +36,4 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 * Entered username should be removed if Clear button is clicked
 * Entered password should be removed if Clear button is clicked
 * Entered username and password should be removed if Clear button is clicked
-* Entered password should be revealed if Toggle Password button is clicked
+* Entered password should be revealed if Eye Icon button is clicked
