@@ -38,3 +38,22 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 * Entered password should be removed if Clear button is clicked
 * Entered username and password should be removed if Clear button is clicked
 * Entered password should be revealed if Eye Icon button is clicked
+## Add Account
+* Should be able to add Active Savings Account 
+* Should be able to add Active Checking Account 
+* Should be able to add Active Account for Credit Card
+* Should be able to add Active Savings Account with Overdraft Protection
+* Should be able to add Active Checking Account with Overdraft Protection
+* Should be able to add Active Account for Credit Card with Overdraft Protection
+* Should be able to add Inactive Savings Account 
+* Should be able to add Inactive Checking Account 
+* Should be able to add Inactive Account for Credit Card
+* Should not be able to add new account when Account Name is blank
+* Should not be able to add new account when Account Type is blank
+* Should not be able to add new account when Initial Balance is blank
+* Should not be able to add new account when Cancel button is clicked
+* Should not be able to add new account when X button is clicked
+## Delete Account
+* Should be able to delete account
+* Should not be able to delete account when Cancel button is clicked
+* Each account should have Delete button
