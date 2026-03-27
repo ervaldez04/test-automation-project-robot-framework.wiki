@@ -17,9 +17,10 @@ Automated Test Case for QA Playground Bank Page helps QAs in easier Regression t
 # Test Environment
 Link: https://www.qaplayground.com/bank 
 Test Framework: Robot Framework
+Repository: Github
 Version Control: GIT
 IDE: Visual Studio Code
-CI/CD: Github Action
+CI/CD: Jenkins
 
 ***
 Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com/Bug_Bug_TEST_PLAN_example_20b66d9113.pdf)
