@@ -53,6 +53,8 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 * Should not be able to add new account when Initial Balance is blank
 * Should not be able to add new account when Cancel button is clicked
 * Should not be able to add new account when X button is clicked
+* Active Status should be selected by default
+* Enable Overdraft Protection should ot be selected by default
 ## Delete Account
 * Should be able to delete account
 * Should not be able to delete account when Cancel button is clicked
