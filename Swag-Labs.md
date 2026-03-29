@@ -27,6 +27,7 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 ***
 
 # Test Case
+## Login Functionality
 * Should be able to login using valid credential
 * Should not be able to login using invalid credential
 * Should not be able to login using locked user
