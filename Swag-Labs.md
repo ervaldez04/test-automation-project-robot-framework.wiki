@@ -26,11 +26,11 @@ CI/CD: Jenkins
 Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com/Bug_Bug_TEST_PLAN_example_20b66d9113.pdf)
 ***
 
-# Test Case:
-Should be able to login using valid credential
-Should not be able to login using invalid credential
-Should not be able to login using locked user
-Error Message should display if Username field is blank
-Error Message should display if Password field is blank
-Error Message should display if both username and password are blank
-Entered password should be hidden by default
+# Test Case
+* Should be able to login using valid credential
+* Should not be able to login using invalid credential
+* Should not be able to login using locked user
+* Error Message should display if Username field is blank
+* Error Message should display if Password field is blank
+* Error Message should display if both username and password are blank
+* Entered password should be hidden by default
