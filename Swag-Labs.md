@@ -35,3 +35,9 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 * Error Message should display if Password field is blank
 * Error Message should display if both username and password are blank
 * Entered password should be hidden by default
+## Sort Functionality
+* Products should be sorted by Name in Ascending Order by default
+* Products should be able to be sorted by Name in Ascending Order
+* Products should be able to be sorted by Name in Descending Order
+* Products should be able to be sorted by Price in Ascending Order
+* Products should be able to be sorted by Price in Descending Order
