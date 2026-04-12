@@ -41,3 +41,7 @@ Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com
 * Products should be able to be sorted by Name in Descending Order
 * Products should be able to be sorted by Price in Ascending Order
 * Products should be able to be sorted by Price in Descending Order
+## Add To Cart Functionality
+* Should be able to add item in cart
+* Should be able to add multiple items in cart
+* Should not be able to add item already in cart
