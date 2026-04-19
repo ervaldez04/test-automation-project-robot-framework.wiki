@@ -17,13 +17,30 @@ Automated Test Case for Swagger Pet Store helps QAs in easier Regression testing
 # Test Environment
 Link: https://petstore.swagger.io/
 Test Framework: Robot Framework
-Repository: Github
-Version Control: GIT
-IDE: Visual Studio Code
+Repository: Github 
+Version Control: GIT 
+IDE: Visual Studio Code 
 CI/CD: Jenkins
 
 ***
 Sample: [Sample Test Plan](https://bugbug-homepage.s3.eu-central-1.amazonaws.com/Bug_Bug_TEST_PLAN_example_20b66d9113.pdf)
 ***
-
+***
+https://formatjsononline.com/api-tester
+***
 # Test Case
+## Pet Section
+* POST: Add New Pet - Valid Body
+* POST: Add New Pet - Invalid Body
+* POST: uploadImage
+* POST: Update Pet Data - Existing ID
+* POST: Update Pet Data - Non-Existing ID
+* GET: findByStatus - Available
+* GET: findByStatus - Pending
+* GET: findByStatus - Sold
+* GET: findByStatus - Multiple Status
+* GET: findByStatus - Non-Existing
+* GET: petId - Existing
+* GET: petId - Non-Existing
+* Delete: Existing ID
+* Delete: Non-Existing ID
