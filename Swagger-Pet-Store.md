@@ -31,7 +31,7 @@ https://formatjsononline.com/api-tester
 # Test Case
 ## Pet Section
 * POST: Add New Pet - Valid Body
-* POST: Add New Pet - Invalid Body
+* POST: Add New Pet - Missing Parameter
 * POST: uploadImage
 * POST: Update Pet Data - Existing ID
 * POST: Update Pet Data - Non-Existing ID
@@ -42,5 +42,5 @@ https://formatjsononline.com/api-tester
 * GET: findByStatus - Non-Existing
 * GET: petId - Existing
 * GET: petId - Non-Existing
-* Delete: Existing ID
-* Delete: Non-Existing ID
+* DELETE: Existing ID
+* DELETE: Non-Existing ID
